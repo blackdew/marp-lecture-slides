@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>3주차 강사용 진행표</title>
+<style>
+:root{--bg:#F6F5F2;--panel:#fff;--line:#DEDAD1;--fg:#1A1D22;--dim:#525B66;--faint:#88919C;
+  --acc:#13735F;--accs:rgba(19,115,95,.09)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.6;font-size:16px;word-break:keep-all;
+  font-family:"IBM Plex Sans KR","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:820px;margin:0 auto;padding:28px 16px 56px}
+header{margin-bottom:20px}
+.kicker{font-size:12px;letter-spacing:.16em;color:var(--acc);font-weight:600}
+h1{font-size:28px;line-height:1.3;margin:6px 0 4px}
+.lede{color:var(--dim);margin:0}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0;
+  break-inside:avoid}
+h2{font-size:19px;margin:0 0 10px;line-height:1.4}
+h2 small{font-size:13px;font-weight:500;color:var(--faint);margin-left:8px}
+h3{font-size:15px;margin:16px 0 6px;color:var(--dim)}
+p{margin:6px 0}
+ul,ol{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+.q{display:block;background:var(--accs);border-left:3px solid var(--acc);border-radius:6px;
+  padding:9px 12px;margin:8px 0;font-weight:600}
+.say{font-weight:600;color:var(--acc)}
+td .say{white-space:nowrap}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#F1EEE8;font-weight:600;white-space:nowrap}
+td.w{min-width:180px;padding:4px 6px}
+textarea.f{display:block;width:100%;min-height:36px;border:1.5px solid var(--line);border-radius:6px;
+  background:#fff;color:inherit;font:inherit;font-size:16px;line-height:1.5;padding:5px 2px;
+  resize:none;overflow:hidden}
+td.w textarea.f{border:0}
+textarea.f::placeholder{color:var(--dim);opacity:.8}
+textarea.f:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.blank{margin:4px 0 10px}
+.pick{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0;padding:0;list-style:none}
+.pick li{margin:0}
+.pick label{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.pick input{width:17px;height:17px;margin:0;accent-color:var(--acc)}
+.store{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:12px 0 0;font-size:14px;color:var(--dim)}
+.store button{font:inherit;font-size:13px;color:var(--dim);background:var(--panel);border:1px solid var(--line);
+  border-radius:8px;padding:5px 11px;cursor:pointer}
+.store button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.store button.arm{color:#fff;background:#B3261E;border-color:#B3261E}
+#save-status{color:var(--acc);font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--acc);background:var(--accs);
+  border-radius:99px;padding:1px 9px;margin-left:6px;white-space:nowrap}
+.note{font-size:14px;color:var(--dim)}
+.warn{background:#FBEDEC;border-left:3px solid #B3261E;border-radius:6px;padding:9px 12px;margin:8px 0;font-weight:600}
+.got{background:var(--accs);border-radius:6px;padding:8px 12px;margin:12px 0 0}
+tr.do td{background:var(--accs)}
+td.t{white-space:nowrap;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--faint);margin-top:18px}
+@media (max-width:560px){h1{font-size:23px}section{padding:15px 14px}table{font-size:14px}}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;font-size:11.5pt}
+  main{max-width:none;padding:0}
+  section{border-color:#bbb;margin:9px 0;padding:12px 14px}
+  .q,tr.do td,th,.tag{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+  .store{display:none}
+  textarea.f{border-bottom-color:#999}
+  textarea.f::placeholder{color:transparent}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div class="kicker">WEEK 3 / 4 · 강사용</div><h1>3주차 강사용 진행표</h1><p class="lede">파악하고 설명하는 능력 · 시각별 진행과 수업 채팅창에 올릴 문장</p></header>
+<section><h2>강의 전에 준비할 것</h2><ul><li>ChatGPT 데스크탑 앱에서 Codex 화면이 열리는지 확인</li><li>지난주의 <b>2주차</b> 폴더로 모든 실습을 한 번씩 직접 실행</li><li>2주차 폴더가 없는 수강생에게 줄 예시 폴더와, 그 폴더를 나눠 줄 방법 준비</li><li>수강생용 실습지(<code>worksheet.html</code>) 주소를 수업 채팅창에 올릴 수 있게 준비</li><li>아래의 ‘수업 채팅창에 올릴 문장’을 복사해 둘 곳 준비</li></ul></section>
+<section><h2>강의 전에 Windows에서 확인할 것</h2><p class="note">리허설은 Mac에서, 앱의 화면이 아니라 앱에 들어 있는 Codex 실행 파일로 했습니다. 아래 항목은 수강생과 같은 Windows의 앱에서 한 번씩 실행해서, 되는지와 걸리는 시간을 확인합니다.</p><div class="tw"><table><thead><tr><th>항목</th><th>확인할 내용</th><th>안 될 때</th></tr></thead><tbody><tr><td>폴더 파악</td><td>앱에서 폴더의 파일을 읽고 설명하는지, 허용을 묻는 창이 뜨는지</td><td>강사의 화면으로 보여 주기</td></tr><tr><td>안내 문서</td><td>문서가 폴더에 생기는지, 어떤 형식의 파일로 생기는지</td><td>채팅에 나온 글을 직접 저장하게 하기</td></tr><tr><td>문서 대조</td><td>새 채팅에서 폴더의 문서를 찾아 읽는지</td><td>문서의 이름을 정확히 적어서 다시 보내기</td></tr><tr><td>설명 자료</td><td>웹페이지가 폴더에 생기는지, 두 번 눌러서 열리는지</td><td>강사의 결과 화면 보여 주기</td></tr><tr><td>서로 설명하기</td><td>수업 채팅창으로 설명과 질문을 주고받는 데 걸리는 시간</td><td>강사가 두세 사람의 설명을 골라 읽기</td></tr></tbody></table></div></section>
+<section><h2>시간표</h2><p class="note">색이 칠해진 줄은 수강생이 직접 해보는 시간입니다. ‘질문’은 수업 채팅창으로 답을 듣는 시간입니다.</p><div class="tw"><table><thead><tr><th>시각</th><th>시간</th><th>구간</th><th>장표</th><th>화면의 글</th></tr></thead><tbody><tr><td class="t">00:00</td><td class="t">1분</td><td>열기</td><td>오늘 2시간</td><td></td></tr><tr><td class="t">00:01</td><td class="t">4분</td><td>열기</td><td>지난 한 주<span class="tag">질문</span></td><td>지난 한 주, 무엇을 맡겨 보셨나요?</td></tr><tr><td class="t">00:05</td><td class="t">3분</td><td>열기</td><td>지난주 폴더<span class="tag">질문</span></td><td>지난주 폴더에 무엇이 들어 있습니까?</td></tr><tr><td class="t">00:08</td><td class="t">0분</td><td>파악과 설명</td><td>[섹션] 파악과 설명</td><td>왜 파악과 설명인가</td></tr><tr><td class="t">00:08</td><td class="t">2분</td><td>파악과 설명</td><td>빠른 결과</td><td>에이전트는 빠르게, 많이 만듭니다</td></tr><tr><td class="t">00:10</td><td class="t">2분</td><td>파악과 설명</td><td>모르는 결과</td><td>만든 양이 늘수록 모르는 부분도 늘어납니다</td></tr><tr><td class="t">00:12</td><td class="t">2분</td><td>파악과 설명</td><td>사람의 능력</td><td>에이전트가 한 일을 파악하고 설명하는 능력</td></tr><tr><td class="t">00:14</td><td class="t">2분</td><td>파악과 설명</td><td>오늘의 순서</td><td>파악에서 설명까지의 순서</td></tr><tr><td class="t">00:16</td><td class="t">2분</td><td>파악과 설명</td><td>그럴듯한 오류</td><td>그럴듯한 설명도 틀릴 수 있습니다</td></tr><tr><td class="t">00:18</td><td class="t">0분</td><td>파악하기</td><td>[섹션] 파악하기</td><td>폴더 하나를 파악하기</td></tr><tr><td class="t">00:18</td><td class="t">1분</td><td>파악하기</td><td>파악의 쓰임</td><td>설명하지 못하던 폴더를 설명할 수 있게</td></tr><tr class="do"><td class="t">00:19</td><td class="t">2분</td><td>파악하기</td><td>폴더 고르기<span class="tag">실습</span></td><td>새 채팅에서 2주차 폴더를 고릅니다</td></tr><tr class="do"><td class="t">00:21</td><td class="t">7분</td><td>파악하기</td><td>폴더 파악<span class="tag">실습</span></td><td>첫 번째 실습 · 폴더 파악하기</td></tr><tr><td class="t">00:28</td><td class="t">1분</td><td>파악하기</td><td>에이전트의 설명</td><td>에이전트가 한 설명</td></tr><tr class="do"><td class="t">00:29</td><td class="t">4분</td><td>파악하기</td><td>되묻기<span class="tag">실습</span></td><td>모르는 것을 되묻기</td></tr><tr class="do"><td class="t">00:33</td><td class="t">2분</td><td>파악하기</td><td>한 줄로 적기<span class="tag">실습</span></td><td>들은 설명을 한 줄로 적기</td></tr><tr><td class="t">00:35</td><td class="t">1분</td><td>파악하기</td><td>파악하기에서 익힌 방법<span class="tag">질문</span></td><td>파악하기에서 익힌 방법</td></tr><tr><td class="t">00:36</td><td class="t">0분</td><td>검증하기</td><td>[섹션] 검증하기</td><td>설명과 실제를 대조하기</td></tr><tr><td class="t">00:36</td><td class="t">1분</td><td>검증하기</td><td>검증의 쓰임</td><td>들은 설명이 실제와 맞는지 확인</td></tr><tr class="do"><td class="t">00:37</td><td class="t">5분</td><td>검증하기</td><td>확인과 추측<span class="tag">실습</span></td><td>두 번째 실습 · 확인과 추측 나누기</td></tr><tr><td class="t">00:42</td><td class="t">2분</td><td>검증하기</td><td>에이전트의 답</td><td>에이전트가 나눈 확인과 추측</td></tr><tr class="do"><td class="t">00:44</td><td class="t">7분</td><td>검증하기</td><td>직접 열어 보기<span class="tag">실습</span></td><td>직접 열어서 대조</td></tr><tr class="do"><td class="t">00:51</td><td class="t">3분</td><td>검증하기</td><td>확인 범위<span class="tag">실습</span></td><td>확인하지 못한 것은 확인하지 못했다고 남기기</td></tr><tr><td class="t">00:54</td><td class="t">2분</td><td>검증하기</td><td>검증하기에서 익힌 방법<span class="tag">질문</span></td><td>검증하기에서 익힌 방법</td></tr><tr><td class="t">00:56</td><td class="t">10분</td><td>쉬는 시간</td><td>쉬는 시간</td><td>쉬는 시간 10분</td></tr><tr><td class="t">01:06</td><td class="t">0분</td><td>문서화하기</td><td>[섹션] 문서화하기</td><td>지금의 상태를 문서로 남기기</td></tr><tr><td class="t">01:06</td><td class="t">1분</td><td>문서화하기</td><td>문서화의 쓰임</td><td>채팅은 지나가고 문서는 남습니다</td></tr><tr class="do"><td class="t">01:07</td><td class="t">6분</td><td>문서화하기</td><td>안내 문서<span class="tag">실습</span></td><td>세 번째 실습 · 안내 문서 만들기</td></tr><tr><td class="t">01:13</td><td class="t">1분</td><td>문서화하기</td><td>폴더 안내</td><td>에이전트가 쓴 폴더 안내</td></tr><tr class="do"><td class="t">01:14</td><td class="t">5분</td><td>문서화하기</td><td>문서 대조<span class="tag">실습</span></td><td>새 채팅에서 문서와 실제 대조</td></tr><tr><td class="t">01:19</td><td class="t">1분</td><td>문서화하기</td><td>찾은 곳<span class="tag">질문</span></td><td>새 채팅이 찾은 곳</td></tr><tr class="do"><td class="t">01:20</td><td class="t">3분</td><td>문서화하기</td><td>문서 고치기<span class="tag">실습</span></td><td>찾은 곳을 문서에 반영</td></tr><tr><td class="t">01:23</td><td class="t">2분</td><td>문서화하기</td><td>문서화의 기준</td><td>문서화의 기준</td></tr><tr><td class="t">01:25</td><td class="t">1분</td><td>문서화하기</td><td>문서화하기에서 익힌 방법</td><td>문서화하기에서 익힌 방법</td></tr><tr><td class="t">01:26</td><td class="t">0분</td><td>문서 최적화</td><td>[섹션] 문서 최적화</td><td>문서를 짧고 정확하게</td></tr><tr><td class="t">01:26</td><td class="t">1분</td><td>문서 최적화</td><td>최적화의 쓰임</td><td>고칠수록 문서는 길어지고 겹칩니다</td></tr><tr class="do"><td class="t">01:27</td><td class="t">5분</td><td>문서 최적화</td><td>문서 정리<span class="tag">실습</span></td><td>네 번째 실습 · 문서 정리하기</td></tr><tr><td class="t">01:32</td><td class="t">2분</td><td>문서 최적화</td><td>정리 전과 후<span class="tag">질문</span></td><td>정리 전과 후</td></tr><tr><td class="t">01:34</td><td class="t">3분</td><td>문서 최적화</td><td>최적화의 기준</td><td>문서 최적화의 기준</td></tr><tr><td class="t">01:37</td><td class="t">1분</td><td>문서 최적화</td><td>문서 최적화에서 익힌 방법</td><td>문서 최적화에서 익힌 방법</td></tr><tr><td class="t">01:38</td><td class="t">0분</td><td>설명하기</td><td>[섹션] 설명하기</td><td>문서를 바탕으로 사람에게 설명하기</td></tr><tr><td class="t">01:38</td><td class="t">1분</td><td>설명하기</td><td>설명의 쓰임</td><td>처음 보는 사람이 바로 알 수 있는 한 장</td></tr><tr class="do"><td class="t">01:39</td><td class="t">5분</td><td>설명하기</td><td>설명 자료<span class="tag">실습</span></td><td>다섯 번째 실습 · 설명 자료 만들기</td></tr><tr><td class="t">01:44</td><td class="t">1분</td><td>설명하기</td><td>폴더 한눈에</td><td>에이전트가 만든 한 장짜리 설명 자료</td></tr><tr class="do"><td class="t">01:45</td><td class="t">5분</td><td>설명하기</td><td>서로 설명하기<span class="tag">실습</span></td><td>한 문장으로 설명하고 질문 받기</td></tr><tr><td class="t">01:50</td><td class="t">2분</td><td>설명하기</td><td>문서의 빈 곳</td><td>답하지 못한 질문은 문서의 빈 곳입니다</td></tr><tr><td class="t">01:52</td><td class="t">1분</td><td>설명하기</td><td>설명하기에서 익힌 방법</td><td>설명하기에서 익힌 방법</td></tr><tr><td class="t">01:53</td><td class="t">0분</td><td>마무리</td><td>[섹션] 마무리</td><td>오늘 한 일 돌아보기</td></tr><tr><td class="t">01:53</td><td class="t">1분</td><td>마무리</td><td>오늘 만든 문서</td><td>오늘 만든 문서</td></tr><tr><td class="t">01:54</td><td class="t">2분</td><td>마무리</td><td>오늘 익힌 방법<span class="tag">질문</span></td><td>오늘 익힌 방법</td></tr><tr><td class="t">01:56</td><td class="t">1분</td><td>마무리</td><td>중심 문장</td><td>에이전트가 한 일을 파악하고 다른 사람에게 설명하는 능력</td></tr><tr><td class="t">01:57</td><td class="t">1분</td><td>마무리</td><td>다음 주</td><td>오늘 손으로 한 순서를 다음 주에 스킬로 만듭니다</td></tr><tr><td class="t">01:58</td><td class="t">2분</td><td>마무리</td><td>이번 주</td><td>이번 주의 과제</td></tr></tbody></table></div></section>
+<section><h2>수업 채팅창에 올릴 문장</h2><div class="tw"><table><thead><tr><th>시각</th><th>장표</th><th>올릴 문장</th></tr></thead><tbody><tr><td class="t">00:18</td><td>파악의 쓰임</td><td>수강생용 실습지 주소</td></tr><tr><td class="t">00:21</td><td>폴더 파악</td><td>이 폴더에 무엇이 있고, 각각 무엇을 하는 파일인지 설명해줘. 어려운 말은 쉬운 말로 풀어줘.</td></tr><tr><td class="t">00:29</td><td>되묻기</td><td>‘friend-card-site’ 폴더는 왜 생겼고, 지워도 되는지 알려줘.</td></tr><tr><td class="t">00:37</td><td>확인과 추측</td><td>방금 설명한 내용 가운데 네가 직접 열어서 확인한 것과 추측한 것을 나눠서 적어줘.</td></tr><tr><td class="t">01:07</td><td>안내 문서</td><td>지금까지 파악한 내용을 이 폴더의 안내 문서로 정리해줘. 처음 보는 사람이 읽는다고 생각하고, 무엇이 있는지, 어떻게 여는지, 확인하지 못한 것은 무엇인지 적어줘. 파일 이름은 ‘폴더 안내’로 해줘.</td></tr><tr><td class="t">01:14</td><td>문서 대조</td><td>‘폴더 안내’ 문서가 이 폴더의 실제 내용과 맞는지 확인해줘. 틀린 곳과 빠진 곳을 찾아줘.</td></tr><tr><td class="t">01:20</td><td>문서 고치기</td><td>찾은 곳을 ‘폴더 안내’에 반영해서 고쳐줘.</td></tr><tr><td class="t">01:27</td><td>문서 정리</td><td>‘폴더 안내’에서 같은 내용이 두 번 나오는 곳과 지금은 맞지 않는 내용을 찾아서 정리해줘. 정리 전과 후의 분량도 알려줘.</td></tr><tr><td class="t">01:39</td><td>설명 자료</td><td>‘폴더 안내’를 바탕으로, 이 폴더를 처음 보는 사람에게 보여 줄 한 장짜리 설명 자료를 웹페이지로 만들어줘. 인터넷에 올리지는 마.</td></tr></tbody></table></div><p class="note">‘friend-card-site’는 예시 폴더에 있는 이름입니다. 수강생은 자기 설명에 나온 모르는 이름으로 바꿔서 보냅니다.</p></section>
+<section><h2>막힌 수강생에게 알려줄 문장</h2><div class="tw"><table><thead><tr><th>상황</th><th>알려줄 내용</th></tr></thead><tbody><tr><td>진행이 멈춘 것처럼 보임</td><td>채팅을 아래로 내려 허용이나 승인을 묻는 창이 떠 있는지 확인</td></tr><tr><td>‘이 폴더를 신뢰할까요?’ 창이 뜸</td><td>‘폴더 신뢰’ 누르기. 폴더마다 한 번만 뜸</td></tr><tr><td>2주차 폴더가 없음</td><td>강사가 준비한 예시 폴더 내려받기</td></tr><tr><td>폴더에 파일이 한두 개뿐임</td><td>그대로 진행. 설명이 짧게 나와도 실습의 순서는 같음</td></tr><tr><td>에이전트가 파일을 지우거나 옮기려 함</td><td><span class="say">“아무것도 지우거나 옮기지 마. 설명만 해줘”</span></td></tr><tr><td>설명에 모르는 말이 많음</td><td><span class="say">“더 쉬운 말로 다시 설명해줘”</span></td></tr><tr><td>새 채팅에서 문서를 찾지 못함</td><td>2주차 폴더를 다시 골랐는지 확인하고, 문서의 이름을 정확히 적기</td></tr><tr><td>에이전트가 구성을 설명하고 확인을 구함</td><td><span class="say">“응, 만들어줘”</span></td></tr><tr><td>인터넷에 올려도 되는지 물음</td><td>올리지 말라고 답하게 하기</td></tr><tr><td>첫 문장만 전송함</td><td>멈추지 않고 나머지 문장을 이어서 전송</td></tr></tbody></table></div></section>
+<footer>이 문서는 <code>_build/handouts.py</code>가 덱에서 만든 생성물입니다.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="긴 문서를 짧게 줄인 모습" fill="none" stroke="#13735F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="8" width="40" height="104" rx="6" opacity=".5"/>
+<path d="M20 24h20M20 36h20M20 48h20M20 60h20M20 72h20M20 84h20M20 96h12" opacity=".4"/>
+<path d="M56 60h12m-5-6l6 6-6 6"/>
+<rect x="74" y="34" width="38" height="52" rx="6"/>
+<path d="M83 48h20M83 60h20M83 72h12" stroke-width="4"/></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="흐려지는 말풍선과 남아 있는 문서" fill="none" stroke="#13735F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 20h44a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H38L26 72V60H10a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8z"
+ transform="translate(6 4)" stroke-dasharray="5 6" opacity=".45"/>
+<rect x="66" y="34" width="44" height="72" rx="6"/>
+<path d="M76 52h24M76 64h24M76 76h24M76 88h14" opacity=".55"/></svg>
