@@ -29,7 +29,8 @@
     ├── lecture-11-agent-life-transition/
     ├── lecture-12-agent-life-transition/
     ├── lecture-15-codex-4weeks/      # Codex 4주 과정 1강
-    └── lecture-16-codex-week2/       # Codex 4주 과정 2강
+    ├── lecture-16-codex-week2/       # Codex 4주 과정 2강
+    └── lecture-17-codex-week3/       # Codex 4주 과정 3강
 ```
 
 ### 강의 폴더 구성
@@ -49,25 +50,30 @@ lecture-XX-<주제명>/
 └── lecture.html       # 빌드 결과
 ```
 
-#### 생성기 경로 (15·16강)
+#### 생성기 경로 (15·16·17강)
 
 ```text
 lecture-XX-<주제명>/
-├── requirements.md
+├── requirements.md    # 대상 · 목표 · 리허설 결과 · 확인하지 못한 것
 ├── _build/
 │   ├── wN.py          # 슬라이드 원본. 여기만 편집
 │   ├── svg*.py        # SVG 그림 정의
+│   ├── imgs*.py       # 캡처 그림 등록 (16강부터는 captures/ 의 파일을 읽음)
 │   ├── build.py       # → weekN.html
 │   ├── build_marp.py  # → lecture.md + images/
-│   └── outline.py     # → outline.md
+│   ├── outline.py     # → outline.md
+│   └── handouts.py    # → worksheet.html, runsheet.html (16강부터)
+├── captures/          # 캡처 원본 (16강부터). 그림을 바꿀 때는 여기의 파일을 교체
 ├── images/            # 생성물. 그림 파일. build.py 와 build_marp.py 가 저장
 ├── outline.md         # 생성물
 ├── lecture.md         # 생성물
 ├── weekN.html         # 발표용 본 슬라이드
+├── worksheet.html     # 생성물. 수강생용 실습지 (16강부터)
+├── runsheet.html      # 생성물. 강사용 진행표 (16강부터)
 └── lecture.html       # Marp 결과
 ```
 
-생성기 경로에서 `lecture.md` 와 `outline.md` 는 생성물입니다. 직접 고치면 다음 빌드에서 사라집니다.
+생성기 경로에서 `wN.py` 와 `captures/` 를 뺀 나머지는 생성물입니다. 직접 고치면 다음 빌드에서 사라집니다.
 
 ## 작업 흐름
 
@@ -143,7 +149,7 @@ learnings 파일은 Git 추적 대상으로, 팀원 간에 공유됩니다.
 
 | 항목 | Marp 경로 | 생성기 경로 |
 |------|-----------|-------------|
-| 해당 강의 | 09 · 10 · 11 · 12 | 15 · 16 |
+| 해당 강의 | 09 · 10 · 11 · 12 | 15 · 16 · 17 |
 | 원본 파일 | `lecture.md` | `_build/wN.py` |
 | 발표용 산출물 | `lecture.html` | `weekN.html` |
 | 빌드 명령 | `./generate-presentation.sh` | `python3 build.py N` |
@@ -178,7 +184,9 @@ size: 16:9
 - `build.py` → `weekN.html`: 발표용. 발표자 노트 토글, 16:9 자동 맞춤, 휴대폰 문서 모드
 - `weekN.html` 은 캡처 그림을 `images/` 의 파일로 불러옵니다. 옮길 때는 `images/` 폴더를 함께 옮깁니다
 - `build_marp.py` → `lecture.md`: Marp 변환용. PDF·PPTX 출력과 포털 등재에 씁니다
-- 16강은 생성기를 복사하지 않고 15강 것을 `_build/_shared.py` 로 참조합니다
+- 16강과 17강은 생성기를 복사하지 않고 15강 것을 `_build/_shared.py` 로 참조합니다
+- 실습지와 진행표의 공통 부품은 15강의 `_build/handkit.py` 에 있고, 주차별 `handouts.py` 는 그 주차의 내용만 적습니다
+- 17강은 16강의 픽토그램(`svgx.py`)도 함께 씁니다
 
 ### Marp 설치
 
@@ -219,6 +227,21 @@ npm install -g @marp-team/marp-cli
 
 이 규칙은 [fluent-korean](https://github.com/snflkd/fluent-korean) 지침을 따릅니다.
 코드, 코드 주석, 커밋 메시지, 인용문에는 적용하지 않습니다.
+
+### Codex 4주 과정의 화면 문구
+
+15강 이후의 Codex 과정 덱에 적용합니다. 형식의 기준은 1강 덱(`lecture-15-codex-4weeks/_build/w1.py`)입니다.
+
+- 한 장에 그림 하나와 문장 하나를 둡니다. 설명은 발표자 노트에 씁니다.
+- 화면 글은 명사형을 기본으로 합니다.
+- "내 상황", "내 일"처럼 "내"로 시작하는 표현을 쓰지 않습니다. "상황", "각자의", "직접"으로 씁니다. 에이전트에게 보내는 요청 문장 안의 "내"는 그대로 둡니다.
+- 대상을 개수로 부르지 않습니다. "다섯 문장", "두 요청" 대신 대상의 이름을 씁니다.
+- 화면에 싣는 요청 문장은 Codex에 실제로 보내서 확인한 문장입니다. 문장을 바꾸면 다시 보냅니다.
+- 확인하지 못한 내용은 발표자 노트와 `requirements.md` 의 "확인하지 못한 것"에 적습니다.
+- 예시의 사연은 예시라고 발표자 노트에 밝힙니다. 강사의 경험처럼 쓰지 않습니다.
+- 실습이 바뀌는 자리마다 구분 장표를 둡니다.
+- 새 개념은 실습으로 먼저 경험하게 한 뒤에 이름과 원리를 설명합니다.
+- 1강이 쓰지 않은 부품은 쓰기 전에 확인을 받습니다.
 
 ### 용어: 표준 기술 용어를 쓰고 비유로 덮지 않는다
 
@@ -385,7 +408,7 @@ Marp CLI의 `--pdf` 옵션은 Puppeteer 오류로 실패할 수 있습니다. �
 
 ### 생성기 경로 빌드
 
-15·16강은 `_build/` 안에서 실행합니다.
+15·16·17강은 `_build/` 안에서 실행합니다. 주차 번호만 바꿉니다.
 
 ```bash
 cd lectures/lecture-16-codex-week2/_build

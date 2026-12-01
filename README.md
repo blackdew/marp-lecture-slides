@@ -14,8 +14,9 @@ AI 에이전트 오픈 강의 슬라이드 저장소입니다. 마크다운과 �
 | `lecture-12-agent-life-transition` | AI Agent 활용 생활·업무 전환 | 대학생·교직원 | 2시간 | Marp |
 | `lecture-15-codex-4weeks` | 에이전트와 함께하는 삶의 전환: Codex 4주 과정 1강 | 비전공자 30~60대 | 2시간 | 생성기 |
 | `lecture-16-codex-week2` | 에이전트 잘 쓰는 방법: Codex 4주 과정 2강 | 비전공자 30~60대 | 2시간 | 생성기 |
+| `lecture-17-codex-week3` | 파악하고 설명하는 능력: Codex 4주 과정 3강 | 비전공자 30~60대 | 2시간 | 생성기 |
 
-포털에는 09·10·11·12·15강이 등재되어 있습니다.
+일곱 강의 모두 포털에 등재되어 있습니다.
 
 ## 설치
 
@@ -41,22 +42,16 @@ npm install -g @marp-team/marp-cli
 
 첫 번째 인자에 `lectures/` 를 붙이지 않습니다. 스크립트가 자동으로 붙입니다.
 
-### 생성기 경로 (15·16강)
+### 생성기 경로 (15·16·17강)
 
-원본은 `_build/wN.py` 하나입니다. `lecture.md` 와 `outline.md` 는 생성물이므로 직접 고치지 않습니다.
+원본은 `_build/wN.py` 하나이고, 나머지는 생성물이므로 직접 고치지 않습니다.
 
 ```bash
 cd lectures/lecture-16-codex-week2/_build
 python3 build.py 2         # → ../week2.html  (발표용 슬라이드)
-python3 build_marp.py 2    # → ../lecture.md + ../images/
-python3 outline.py 2       # → ../outline.md
 ```
 
-Marp 산출물이 필요하면 이어서 실행합니다.
-
-```bash
-cd ../../.. && ./generate-presentation.sh lecture-16-codex-week2 lecture.md
-```
+Marp 산출물, 개요, 실습 자료를 만드는 명령과 검사 방법은 [CLAUDE.md](docs/AGENTS_CONTEXT.md) 의 "생성기 경로 빌드" 절에 있습니다.
 
 ### 라이브 프리뷰
 
