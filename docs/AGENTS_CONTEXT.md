@@ -73,7 +73,7 @@ lecture-XX-<주제명>/
 └── lecture.html       # Marp 결과
 ```
 
-생성기 경로에서 `wN.py` 와 `captures/` 를 뺀 나머지는 생성물입니다. 직접 고치면 다음 빌드에서 사라집니다.
+생성기 경로에서 `wN.py` 와 `captures/` 를 뺀 나머지는 생성물입니다. 직접 고치면 다음 빌드에서 사라집니다. 생성된 `lecture.md` 와 `outline.md` 의 머리에는 그 사실이 적혀 있습니다.
 
 ## 작업 흐름
 
@@ -206,7 +206,7 @@ npm install -g @marp-team/marp-cli
 - **헤딩 주변 공백(Blanks around headings):** 헤딩 위아래에는 한 줄씩 비워둡니다. (MD022)
 - **목록 주변 공백(Blanks around lists):** 목록 위아래에는 한 줄씩 비워둡니다. (MD032)
 - **중복 헤딩 금지(No duplicate headings):** 한 문서 내 동일 제목을 반복하지 않습니다. (MD024)
-- **레이아웃 규칙:** 모든 슬라이드는 Marp 프런트매터(`marp: true`, `size: 16:9`)를 포함하고 `---`로 슬라이드를 구분합니다.
+- **레이아웃 규칙:** Marp 경로의 `lecture.md` 는 Marp 프런트매터(`marp: true`, `size: 16:9`)를 포함하고 `---`로 슬라이드를 구분합니다. 생성기 경로의 `lecture.md` 는 생성기가 같은 형식으로 만듭니다.
 - **이름 규칙:** 디렉터리는 소문자 케밥 케이스(`lecture-xx-topic`), 이미지 파일은 `img_1_1_daily_losses.svg`처럼 snake_case와 순번 조합을 사용합니다. 주제어는 폴더만 보고 강의를 구분할 수 있어야 합니다. 같은 주제를 대상이나 시간만 바꿔 다시 할 때는 `codex-week2`처럼 구분자를 붙입니다.
 - **스크립트 스타일:** 셸 스크립트는 POSIX 호환 문법과 두 칸 들여쓰기를 유지하며, 필요한 경우에만 한글·영문 병기 주석을 추가합니다.
 
@@ -308,11 +308,11 @@ Marp의 배경 이미지(`![bg left]`, `![bg right]`)는 인라인 이미지와 
 
 ## Marp 디자인 패턴
 
-모든 새 강의 생성 시 다음 디자인 패턴을 적용합니다.
+Marp 경로의 강의에 적용합니다. 생성기 경로의 모양은 `_build/style.py` 와 `_build/marpdeck.py` 가 정합니다.
 
 ### 필수 CSS 템플릿
 
-모든 `lecture.md` 파일의 프런트매터에 다음 CSS를 포함해야 합니다:
+직접 쓰는 `lecture.md` 의 프런트매터에 다음 CSS를 포함합니다:
 
 ```markdown
 ---

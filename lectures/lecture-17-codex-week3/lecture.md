@@ -1,4 +1,6 @@
 ---
+# 이 파일은 _build/build_marp.py 가 만든 생성물입니다. 직접 고치지 마세요.
+# 슬라이드의 원본은 _build/wN.py 입니다. 고친 뒤에 build_marp.py 를 다시 실행합니다.
 marp: true
 title: "3주차 파악하고 설명하는 능력"
 theme: default
