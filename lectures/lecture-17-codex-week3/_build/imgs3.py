@@ -13,6 +13,10 @@ def _uri(name):
     return 'data:image/jpeg;base64,' + base64.b64encode((_CAP / name).read_bytes()).decode()
 
 
-# 2026-12-01, 앱에 들어 있는 Codex 실행 파일에 실제로 요청해서 받은 결과
-GUIDE = _uri('folder-guide.jpg')        # 에이전트가 쓴 ‘폴더 안내.txt’의 앞부분. 글을 화면에 옮겨서 찍음
-ONEPAGE = _uri('folder-onepage.jpg')    # 에이전트가 만든 한 장짜리 설명 자료 ‘폴더 한눈에.html’
+# 수업을 위해 지은 예시. ../materials/3주차/받은 메일.txt 를 메일 화면 모양으로 옮겨서 찍음
+MAIL = _uri('mail-request.jpg')
+
+# 2026-12-04, 앱에 들어 있는 Codex 실행 파일에 실제로 요청해서 받은 결과
+SCHEDULE = _uri('schedule-page.jpg')    # 에이전트가 처음 만든 방제 일정표(schedule-first.html)의 세 부분
+RECORD = _uri('work-record.jpg')        # 에이전트가 쓴 ‘작업 기록.txt’의 앞부분. 글을 화면에 옮겨서 찍음
+REPLY = _uri('mail-reply.jpg')          # 에이전트가 쓴 ‘답장.txt’의 앞부분. 글을 화면에 옮겨서 찍음

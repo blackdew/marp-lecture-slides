@@ -64,6 +64,7 @@ lecture-XX-<주제명>/
 │   ├── outline.py     # → outline.md
 │   └── handouts.py    # → worksheet.html, runsheet.html (16강부터)
 ├── captures/          # 캡처 원본 (16강부터). 그림을 바꿀 때는 여기의 파일을 교체
+├── materials/         # 수강생에게 나눠 주는 실습 재료 (17강). 폴더 원본과 묶음 파일
 ├── images/            # 생성물. 그림 파일. build.py 와 build_marp.py 가 저장
 ├── outline.md         # 생성물
 ├── lecture.md         # 생성물
@@ -73,7 +74,7 @@ lecture-XX-<주제명>/
 └── lecture.html       # Marp 결과
 ```
 
-생성기 경로에서 `wN.py` 와 `captures/` 를 뺀 나머지는 생성물입니다. 직접 고치면 다음 빌드에서 사라집니다. 생성된 `lecture.md` 와 `outline.md` 의 머리에는 그 사실이 적혀 있습니다.
+생성기 경로에서 `wN.py`, `captures/`, `materials/` 를 뺀 나머지는 생성물입니다. 직접 고치면 다음 빌드에서 사라집니다. 생성된 `lecture.md` 와 `outline.md` 의 머리에는 그 사실이 적혀 있습니다.
 
 ## 작업 흐름
 
