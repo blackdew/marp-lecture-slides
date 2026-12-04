@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>작업 기록</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf0f2;color:#171717;font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.75}main{max-width:920px;margin:28px auto;padding:40px;background:#fff}h1{font-size:32px;margin:0 0 12px}h2{font-size:21px;margin:32px 0 12px;border-bottom:1px solid #aaa;padding-bottom:7px}p{margin:10px 0}table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0}th,td{border:1px solid #aaa;padding:9px;text-align:left;vertical-align:top}th{background:#f0f3f1}a{color:#185b3b;overflow-wrap:anywhere}.note{border-left:4px solid #526658;padding:10px 16px;background:#f3f6f4}.table-wrap{overflow-x:auto}button{font:inherit;padding:8px 18px;background:#24543c;color:#fff;border:0;cursor:pointer}button:focus-visible{outline:3px solid #111;outline-offset:3px}li{margin:6px 0}@page{size:A4;margin:15mm}@media print{body{background:white;font-size:10.5pt}main{margin:0;padding:0;max-width:none}button{display:none}h2{break-after:avoid}tr,.note{break-inside:avoid}table{font-size:9pt}a{color:inherit;text-decoration:none}.table-wrap{overflow:visible}}@media(max-width:600px){main{margin:0;padding:24px 16px}h1{font-size:28px}table{min-width:560px}}
+</style></head><body><main>
+<button type="button" onclick="window.print()">작업 기록 인쇄</button>
+<h1>작업 기록</h1>
+<p>들녘농약사의 ○○군 고추 농가 농자재 지원사업 납품 건을 위해 자료를 검토하고, 견적서와 실제 납품 서류를 만든 기록입니다. 이어서 업무를 맡을 사람이 제작 결과와 남은 확인 사항을 파악할 수 있도록 정리했습니다.</p>
+<p class="note"><strong>현재 상태:</strong> 견적서와 거래명세표·납품확인서의 로컬 웹페이지를 만들었습니다. 사용자는 12월 12일 납품을 마쳤다고 알렸습니다. 부가가치세와 최종 지급액은 미확정이며, 세금계산서는 사용자가 직접 발행하기로 했습니다. 인터넷 게시와 팩스 전송은 하지 않았습니다.</p>
+<h2>처음 받은 요청과 자료</h2>
+<p>들녘농약사는 군청에 제출할 견적서를 12월 10일까지 받고, 팩스로도 한 부 받기를 요청했습니다. 납품 희망일은 12월 12일이며 거래명세표·납품확인서를 함께 요청했습니다. 세금계산서는 납품 뒤 발행 요청이었습니다. 지원 한도는 부가세 포함 4,500,000원입니다.</p>
+<div class="table-wrap"><table><thead><tr><th>자료</th><th>내용</th></tr></thead><tbody>
+<tr><td><a href="받은 메일.txt">받은 메일.txt</a></td><td>요청 서류, 제출·납품 기한, 지원 한도, 부가세 문의.</td></tr>
+<tr><td><a href="주문 내역.csv">주문 내역.csv</a></td><td>6개 품목의 규격·수량. 상자·병·봉·포 단위가 섞여 있음.</td></tr>
+<tr><td><a href="공급 단가표.csv">공급 단가표.csv</a></td><td>8개 품목의 규격, 상자당 수량, 낱개 단가. 적용 시작일 2026년 12월 1일.</td></tr>
+<tr><td><a href="거래처 정보.txt">거래처 정보.txt</a></td><td>공급자·구매자의 서류용 정보. 단가는 부가세 별도, 견적 유효기간은 견적일부터 30일. 업체 정보에는 예시·빈자리 표시가 있음.</td></tr>
+</tbody></table></div>
+<h2>만든 것과 제공한 정리</h2>
+<div class="table-wrap"><table><thead><tr><th>결과물</th><th>내용과 상태</th></tr></thead><tbody>
+<tr><td><a href="견적서.html">견적서.html</a></td><td>거래처 정보, 6개 품목, 공급가액 4,445,000원, 부가세 미확정, 납품 희망일, 유효기간을 표시. A4 인쇄용 스타일과 인쇄 버튼 포함. 견적일은 제작 시 기준일인 2026년 12월 4일로 기재.</td></tr>
+<tr><td><a href="납품서류.html">납품서류.html</a></td><td>거래명세표와 납품확인서를 한 파일에 수록. 두 서류를 각각 또는 함께 인쇄하는 버튼과 서류 간 인쇄 페이지 구분 포함. 납품일 2026년 12월 12일, 공급가액 4,125,000원. 납품확인서에는 수령자 등이 직접 작성할 확인일·서명란을 둠.</td></tr>
+<tr><td>대화에서 제공한 표</td><td>메일 요청 요약, 확인 질문 구분, 품목별 원본 대조, 사실·계산·추정 구분, 세금계산서 입력용 정보 추출. 별도의 세금계산서 파일은 만들지 않음.</td></tr>
+</tbody></table></div>
+<p>HTML 문서는 외부 글꼴·이미지·라이브러리에 의존하지 않아 인터넷 없이 열 수 있습니다. 이 기록의 관련 파일 링크를 사용하려면 같은 폴더에 원본과 결과물 파일을 함께 두어야 합니다.</p>
+<h2>사용자 지시로 정한 내용</h2>
+<ul>
+<li>살균제 마를 원래 주문인 1L 10병에서 <strong>500mL 20병</strong>으로 변경했습니다. 이 규격은 제공된 단가표에 있고 병당 단가는 13,000원입니다.</li>
+<li>부가가치세는 <strong>‘확인 후 결정’</strong>, 부가세 포함 최종 합계는 <strong>‘부가가치세 확인 후 확정’</strong>으로 표시했습니다. 0원이나 특정 세율로 확정하지 않았습니다.</li>
+<li>사용자가 납품 완료와 재고 부족을 알린 뒤, 실제 납품 서류의 살충제 사 수량을 <strong>100병에서 60병</strong>으로 반영했습니다. 다른 품목은 견적 수량을 유지했습니다.</li>
+<li>기존 견적서는 보존하고 실제 납품분은 별도 서류로 만들었습니다. 온라인에는 올리지 않았고 세금계산서는 사용자가 직접 발행하기로 했습니다.</li>
+</ul>
+<p>견적서의 A4 구성, 인쇄 버튼, 서류의 배치는 제작 과정에서 제안한 방식입니다. 기존 견적서 구성을 사용자에게 제시하고 승인을 받은 뒤 제작했습니다.</p>
+<h2>품목과 금액</h2>
+<p>단가와 아래 금액은 모두 부가세 제외입니다. 상자 수량은 낱개로 환산했습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>품목</th><th>규격</th><th>단가</th><th>견적 수량</th><th>납품 수량</th><th>실제 공급가액</th></tr></thead><tbody>
+<tr><td>살균제 가</td><td>500mL</td><td>12,000원</td><td>60병</td><td>60병</td><td>720,000원</td></tr>
+<tr><td>살균제 다</td><td>500g</td><td>14,000원</td><td>40봉</td><td>40봉</td><td>560,000원</td></tr>
+<tr><td>살균제 마</td><td>500mL</td><td>13,000원</td><td>20병</td><td>20병</td><td>260,000원</td></tr>
+<tr><td>살충제 바</td><td>500mL</td><td>15,500원</td><td>100병</td><td>100병</td><td>1,550,000원</td></tr>
+<tr><td>살충제 사</td><td>100mL</td><td>8,000원</td><td>100병</td><td>60병</td><td>480,000원</td></tr>
+<tr><td>복합비료 자</td><td>20kg</td><td>18,500원</td><td>30포</td><td>30포</td><td>555,000원</td></tr>
+<tr><th colspan="5">실제 공급가액 합계</th><td><strong>4,125,000원</strong></td></tr>
+</tbody></table></div>
+<p><strong>견적 대비 변경:</strong> 살충제 사는 재고 부족으로 견적 100병 중 60병만 납품하여 공급가액이 320,000원 감소함.</p>
+<p>살균제 가 3상자는 상자당 20병으로 계산해 60병, 살충제 바 5상자는 상자당 20병으로 계산해 100병입니다. 견적 공급가액 4,445,000원에서 미납 40병 × 8,000원인 320,000원을 빼면 실제 공급가액은 4,125,000원입니다. 이 금액을 부가세 포함 최종 지급액으로 확정한 것은 아닙니다.</p>
+<h2>부가가치세 조사에서 확인한 규정</h2>
+<p>아래는 앞선 인터넷 조사에서 확인한 법 조항과 출처입니다. 이번 거래의 적용 세율을 확정한 기록은 아닙니다.</p>
+<ul>
+<li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&amp;chrClsCd=010202&amp;efYd=20260102&amp;lsiSeq=276117">부가가치세법 제29조·제30조·제31조</a>: 공급가액은 부가세를 제외한 금액이고, 일반적인 부가세율은 10%입니다.</li>
+<li><a href="https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032153691">조세특례제한법 제105조 제1항 제5호</a>: 법에서 정한 농민에게 공급하는 일정한 비료·농약에 영세율을 적용하는 규정이 있습니다.</li>
+<li><a href="https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=129423">농·축산·임·어업용 기자재 및 석유류에 대한 부가가치세 영세율 및 면세 적용 등에 관한 특례규정 제2조·제3조</a>: 대상 농민과 제품의 범위를 정합니다. 이번 제품과 거래가 그 요건에 맞는지는 미확인입니다.</li>
+<li><a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032213603">부가가치세법 제32조</a>: 세금계산서에는 공급가액과 부가세액 등을 적도록 규정합니다. 이 규정이 견적서에도 같은 형식을 직접 의무화한다고 설명하지는 않았습니다.</li>
+</ul>
+<p>법령 링크를 열려면 인터넷 연결이 필요합니다. 세금계산서 입력용 표는 거래명세표에서 추출했으며, 공급가액은 4,125,000원으로 정리하고 세액은 미확정으로 남겼습니다.</p>
+<h2>확인한 범위와 검증 결과</h2>
+<ul>
+<li>원본 4개 파일을 모두 읽었습니다. 실제 견적서 HTML의 6개 품목을 단가표·주문 내역·승인된 변경 사항과 대조해 규격, 수량, 단가, 금액과 합계를 검증했습니다.</li>
+<li>거래명세표와 납품확인서의 총 12개 품목 행도 실제 수량과 단가표에 대조했습니다. 두 서류 모두 공급가액 합계 4,125,000원이며 계산이 일치했습니다.</li>
+<li>부가세 미확정 문구, 변경 이유, 서명란, 외부 리소스 의존성 여부를 파일 내용으로 확인했습니다. 원본 자료와 기존 견적서는 변경하지 않았습니다.</li>
+<li>납품 완료일과 재고 부족 사유는 사용자 진술을 반영했습니다. 현장 납품이나 수령 사실을 별도로 확인한 것은 아닙니다.</li>
+</ul>
+<h2>확인하지 못한 것과 후속 업무</h2>
+<div class="table-wrap"><table><thead><tr><th>미확인 사항</th><th>다음 담당자가 할 일</th></tr></thead><tbody>
+<tr><td>부가세율·세액·최종 지급액</td><td>실제 계약 상대, 군청의 역할, 대상 농민 자격, 제품 등록정보를 확인하고 적용 세금 처리를 확정해야 합니다. 보조사업이라는 이유만으로 영세율을 확정하지 않았습니다.</td></tr>
+<tr><td>단가표 적용 승인</td><td>메일의 ‘지난달 단가표’와 제공된 ‘12월 1일 적용 단가표’가 같은 기준인지 사장님에게 확인해야 합니다.</td></tr>
+<tr><td>업체 실제 정보</td><td>공급자 상호의 예시 표시, 양측 사업자번호·대표·주소·전화·팩스의 빈자리 표시를 실제 등록정보로 바꿔야 합니다. 업태·종목·수신 이메일은 자료에 없습니다.</td></tr>
+<tr><td>군청 제출 형식</td><td>실제 군청과 사업 공고·지정 서식이 특정되지 않아 해당 기관의 제출 요건은 확인하지 못했습니다.</td></tr>
+<tr><td>인쇄 화면과 페이지 수</td><td>A4용 CSS는 작성했지만 브라우저의 로컬 파일 접근 차단, 서버 실행 권한 제한, 직접 로딩 도구의 승인 거절로 실제 화면·인쇄 페이지 수·버튼 동작을 확인하지 못했습니다. 제출 전 인쇄 미리보기를 확인해야 합니다.</td></tr>
+<tr><td>수령자 확인과 서명</td><td>납품확인서의 확인일·서명란은 비어 있습니다. 실제 수령자의 확인·서명을 받아야 합니다. 서명된 서류는 받지 않았습니다.</td></tr>
+<tr><td>세금계산서 발행</td><td>사용자가 직접 발행합니다. 작성일자, 적용 세율·세액, 실제 업체 정보와 결제 여부에 따른 청구·영수 구분 등을 확인해야 합니다. 발행 여부와 발급 시기 준수는 확인하지 않았습니다.</td></tr>
+<tr><td>미납 40병의 처리</td><td>추가 납품할지 취소할지는 정하지 않았습니다. 향후 추가 납품한다는 내용을 임의로 넣지 않았습니다.</td></tr>
+<tr><td>문서 전달과 게시</td><td>팩스 전송·군청 제출·이메일 발송·온라인 게시를 수행하지 않았습니다. 실제 인쇄·전달 여부도 확인하지 않았습니다.</td></tr>
+</tbody></table></div>
+<p class="note">다음 단계는 실제 업체 정보와 부가세를 확인하고, 인쇄 미리보기와 수령자 서명을 점검한 뒤 서류 제출 및 사용자 직접 세금계산서 발행을 진행하는 것입니다.</p>
+</main></body></html>
