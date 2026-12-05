@@ -164,16 +164,19 @@ def worksheet():
 
     b.append(sec('문서화 · 문서가 필요한 이유와 단계별 문서',
         '<p>실습으로 하지 않고 강사의 설명으로 봅니다. 요청 문장은 시간이 남을 때와 과제에서 같은 채팅에 보냅니다.</p>'
-        '<h3>문서로 줄이는 문제</h3>'
-        + tbl(['문제', '문서가 하는 일'], [[td(_h.escape(a)), td(_h.escape(t))] for a, t in lines_of('문서로 줄이는 문제')])
-        + '<p class="note">' + _h.escape(foot_of('문서로 줄이는 문제')) + ' 에이전트와 하는 일에도 같은 문제가 생깁니다. '
+        '<h3>문서로 해결하는 문제</h3>'
+        + tbl(['문제', '문서가 하는 일'], [[td(_h.escape(a)), td(_h.escape(t))] for a, t in lines_of('문서로 해결하는 문제')])
+        + '<p class="note">' + _h.escape(foot_of('문서로 해결하는 문제')) + ' 에이전트와 하는 일에도 같은 문제가 생깁니다. '
         '채팅에서 정한 것은 채팅을 닫으면 다시 찾기 어렵습니다.</p>'
-        '<h3>일의 단계마다 필요한 문서</h3>' + rules('단계별 문서')
+        '<h3>일의 단계마다 필요한 문서</h3>'
+        + tbl(['단계', '문서', '적는 것'], [[td(_h.escape(a))] + [td(_h.escape(x.strip())) for x in t.split(':', 1)]
+                                      for a, t in lines_of('단계별 문서')])
         + '<p class="note">' + _h.escape(foot_of('단계별 문서')) + ' AGENTS.md는 Codex가 이 이름으로 찾아 읽으므로 '
         '이름을 바꾸지 않습니다. README.md와 docs 폴더는 흔히 쓰는 이름입니다.</p>'
         '<p class="note">작은 일은 작업 기록 하나로 충분합니다. 일이 길어지고 함께 하는 사람이 늘수록 나눠 씁니다.</p>'
-        '<h3>오늘의 일을 단계에 놓은 예</h3>' + rules('오늘의 폴더')
-        + '<p class="note">' + _h.escape(foot_of('오늘의 폴더')) + '</p>'
+        '<h3>오늘의 견적 건에서 단계마다 남길 내용</h3>'
+        + tbl(['단계', '남길 내용'], [[td(_h.escape(a)), td(_h.escape(t))] for a, t in lines_of('오늘의 문서')])
+        + '<p class="note">' + _h.escape(foot_of('오늘의 문서')) + '</p>'
         '<h3>문서의 기준</h3>' + rules('문서의 기준')
         + '<h3>한 일을 문서로 남기는 요청</h3>' + q(one('작업 기록'))
         + '<h3>고친 뒤에 문서를 맞추는 요청</h3>' + q(SAY['문서 맞추기'][0])
